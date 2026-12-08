@@ -1,0 +1,17 @@
+,group,n,accuracy,precision,recall,f1
+Threshold baseline,ALL,22704,0.7677,0.7618,0.9336,0.839
+Threshold baseline,Cloudy,7720,0.7196,0.6322,0.9653,0.764
+Threshold baseline,Rainy,8365,0.7713,0.7904,0.9274,0.8534
+Threshold baseline,Sunny,6619,0.8193,0.8566,0.9183,0.8864
+Random forest,ALL,22704,0.9811,0.9829,0.988,0.9854
+Random forest,Cloudy,7720,0.9835,0.9753,0.9901,0.9826
+Random forest,Rainy,8365,0.9928,0.9978,0.9922,0.995
+Random forest,Sunny,6619,0.9633,0.971,0.9815,0.9762
+SVM,ALL,22704,0.9807,0.992,0.9781,0.985
+SVM,Cloudy,7720,0.9912,0.9934,0.9879,0.9906
+SVM,Rainy,8365,0.9909,0.9985,0.9888,0.9936
+SVM,Sunny,6619,0.9554,0.9832,0.9583,0.9706
+RF + smoothing,ALL,22704,0.982,0.9825,0.9898,0.9862
+RF + smoothing,Cloudy,7720,0.9855,0.9764,0.9931,0.9847
+RF + smoothing,Rainy,8365,0.9935,0.9972,0.9938,0.9955
+RF + smoothing,Sunny,6619,0.9633,0.9699,0.9827,0.9762
